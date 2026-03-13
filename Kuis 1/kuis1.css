@@ -1,0 +1,23 @@
+body{
+    background-color: lavender;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: auto;
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+table{
+    margin: auto;
+    text-align: center;
+    border-style: dotted;
+    border-color: blueviolet;
+    column-rule-color: blanchedalmond;
+}
+
+th, td{
+    padding: 10px;
+}
